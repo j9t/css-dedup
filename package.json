@@ -4,12 +4,12 @@
     "css-dedup": "bin/css-dedup.js"
   },
   "dependencies": {
-    "postcss": "^8.5.32"
+    "postcss": "^8.5.33"
   },
   "description": "CSS declaration deduplicator for maintainability and performance optimization",
   "devDependencies": {
     "@eslint/js": "^10.0.1",
-    "eslint": "^10.14.0",
+    "eslint": "^10.15.0",
     "globals": "^17.14.0",
     "typescript": "^7.0.2"
   },
